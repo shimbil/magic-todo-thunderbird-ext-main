@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "Magic Todo",
+  "version": "1.0.0",
+  "description": "A clean, general-purpose todo and task management app with priorities, categories, due dates, and checklists.",
+  "permissions": [
+    "storage",
+    "alarms",
+    "notifications",
+    "downloads"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Magic Todo",
+    "default_label": "",
+    "allowed_spaces": [],
+    "default_icon": {
+      "16": "icon.png",
+      "48": "icon.png",
+      "128": "icon.png"
+    }
+  },
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "magic-todo@webspl.com",
+      "strict_min_version": "128.0"
+    }
+  }
+}
